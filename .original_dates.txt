@@ -1,6 +1,0 @@
-2025-10-15|add initial project setup
-2025-10-20|implement ARP scan functionality
-2025-10-25|add TCP and UDP scanning
-2025-10-30|implement multithreaded scanning
-2025-11-05|add JSON export feature
-2025-11-10|update documentation and readme
